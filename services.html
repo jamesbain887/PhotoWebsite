@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prices and services | Little Light Studio</title>
+<meta name="description" content="Newborn, baby and child portrait sessions with clear pricing. Enquire online to book.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Young+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html">Little Light Studio</a>
+  <nav aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="services.html" aria-current="page">Prices and services</a>
+    <a href="#book">Book</a>
+  </nav>
+</div></header>
+
+<main>
+<section><div class="wrap">
+  <h1>Prices and services</h1>
+  <p>Every session includes a pre-session chat, an online gallery and a print release so you can print wherever you like.</p>
+  <ul class="prices">
+    <li>
+      <h3>Newborn session</h3>
+      <p>For babies under 14 days. Around 2 hours at home or in the studio, with 12 edited digital images.</p>
+      <span class="price">£195</span>
+    </li>
+    <li>
+      <h3>Baby milestone session</h3>
+      <p>Sitting up, first smiles, first steps. About 1 hour with 10 edited digital images.</p>
+      <span class="price">£150</span>
+    </li>
+    <li>
+      <h3>Child portrait session</h3>
+      <p>Ages 1 to 12. Studio or outdoor location, about 1 hour with 10 edited digital images.</p>
+      <span class="price">£130</span>
+    </li>
+    <li>
+      <h3>Mini session</h3>
+      <p>20 minutes on selected dates, with 5 edited digital images.</p>
+      <span class="price">£65</span>
+    </li>
+    <li>
+      <h3>Extras</h3>
+      <p>Additional digital images £15 each. Framed prints and albums quoted on request.</p>
+      <span class="price">from £15</span>
+    </li>
+  </ul>
+  <p class="note" style="margin-top:1.5rem">A £50 deposit secures your date and comes off the session price. Prices above are examples. Replace them with your own.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><h3>Enquire</h3><p>Fill in the form below with your preferred dates.</p></li>
+    <li><h3>Plan</h3><p>We chat about location, outfits and what you'd love to capture.</p></li>
+    <li><h3>Session</h3><p>Relaxed and child-led, with breaks whenever they're needed.</p></li>
+    <li><h3>Gallery</h3><p>Your edited images arrive in a private online gallery within two weeks.</p></li>
+  </ol>
+</div></section>
+
+<section id="book"><div class="wrap">
+  <h2>Book a session</h2>
+  <p>Tell me a little about your family and I'll reply within two working days to confirm availability.</p>
+  <!-- Replace YOUR_FORM_ID with the ID from your free Formspree form (see README) -->
+  <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+    <label>Your name <input name="name" required autocomplete="name"></label>
+    <label>Email <input type="email" name="email" required autocomplete="email"></label>
+    <label>Session type
+      <select name="session" required>
+        <option value="">Choose a session</option>
+        <option>Newborn session</option>
+        <option>Baby milestone session</option>
+        <option>Child portrait session</option>
+        <option>Mini session</option>
+        <option>Not sure yet</option>
+      </select>
+    </label>
+    <label>Child's age (or due date) <input name="age"></label>
+    <label>Preferred dates <input name="dates" placeholder="e.g. weekday mornings in March"></label>
+    <label>Anything else I should know? <textarea name="message" rows="4"></textarea></label>
+    <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button class="btn" type="submit">Send enquiry</button>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  © <span id="y">2026</span> Little Light Studio · [Your town] · <a href="mailto:hello@example.com">hello@example.com</a>
+</div></footer>
+<script>document.getElementById("y").textContent=new Date().getFullYear()</script>
+</body>
+</html>
